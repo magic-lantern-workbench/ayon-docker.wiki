@@ -1,0 +1,55 @@
+To deploy a local AYON Server, you may clone the [ayon-docker repository](https://github.com/ynput/ayon-docker) and start the server via Docker Compose commands:
+
+`````
+git clone https://github.com/WizzerWorks/ayon-docker.git
+cd ayon-docker
+docker compose up -d --build
+`````
+
+This sets up all the necessary containers to run AYON locally. After setup, you can access the server at http://localhost:5000/ ([AYON Server Local Deployment](https://help.ayon.app/en/help/articles/2293963-ayon-server-local-deployment)).
+
+# Windows Instructions
+
+On Windows, Docker Desktop with WSL is required. You may need to edit the _docker-compose.yml_ to comment out the line mapping /etc/localtime ([Windows-specific notes](https://help.ayon.app/en/help/articles/2293963-ayon-server-local-deployment#windows)).
+
+# MacOS Instructions
+
+On Mac, if port 5000 is in use (common due to AirPlay Receiver), you can change the port in the d_ocker-compose.yml_ or disable AirPlay Receiver to avoid conflicts ([Mac port issue](https://help.ayon.app/en/help/articles/2293963-ayon-server-local-deployment#mac)).
+
+# Configuration
+
+For configuring AYON Docker, environment variables can be set either in a .env file or under the environment section of the _docker-compose.yml_. After changes, rebuild the containers with:
+
+`````
+docker compose up -d --build
+`````
+
+See ([AYON Docker Configuration Options](https://help.ayon.app/en/help/articles/4287499-ayon-docker-configuration-options)) for more details.
+
+# Monitoring Resource Usage
+
+    To monitor resource usage of the AYON Docker containers, you can run:
+
+`````
+docker stats
+`````
+
+This command gives you live metrics such as CPU, memory, and network I/O usage.
+See ([AYON Server Provisioning](https://help.ayon.app/en/help/articles/4089565-ayon-server-provisioning#how-to-monitor-resources-used-by-ayon-server)) for more details.
+
+# Update Docker Containers
+
+To update the AYON server Docker containers to the latest version, use:
+
+`````
+git pull origin main
+docker compose pull
+docker compose up -d --build
+`````
+
+>[!Note]
+> Don’t forget to backup first. See ([How to Update Your AYON Server](https://help.ayon.app/en/help/articles/3808641-how-to-update-your-ayon-server)).
+
+# Additional AYON Services
+
+You can also run additional AYON services in Docker, such as the AYON Service Host (ASH), which manages addon services through Docker containers and requires access to Docker socket (**/var/run/docker.sock**). See ([AYON Service Host (ASH)](https://help.ayon.app/en/help/articles/7620452-ayon-service-host-ash)).
