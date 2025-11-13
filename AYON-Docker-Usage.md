@@ -11,7 +11,7 @@ See ([AYON Server Local Deployment](https://help.ayon.app/en/help/articles/22939
 
 >[!Note]
 > On initial start-up Ynput attempts to up-sell its "Ynput Cloud" service. Let's skip that and proceed to configure a local server.
-> Create and Administrative user and skip all the other prompts to automate the configuration.
+> Create an Administrative user and skip all the other prompts to automate the configuration.
 
 # Windows Instructions
 
