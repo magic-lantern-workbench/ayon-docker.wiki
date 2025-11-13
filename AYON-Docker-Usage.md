@@ -10,7 +10,7 @@ This sets up all the necessary containers to run AYON locally. After setup, you 
 See ([AYON Server Local Deployment](https://help.ayon.app/en/help/articles/2293963-ayon-server-local-deployment)) for more information.
 
 >[!Note]
-> On initial start-up Ynput attempts to up up-sell its "Ynput Cloud" service. Let's skip that and proceed to configure a local server.
+> On initial start-up Ynput attempts to up-sell its "Ynput Cloud" service. Let's skip that and proceed to configure a local server.
 
 # Windows Instructions
 
