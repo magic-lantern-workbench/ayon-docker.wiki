@@ -9,6 +9,9 @@ docker compose up -d --build
 This sets up all the necessary containers to run AYON locally. After setup, you can access the server at http://localhost:5000/.
 See ([AYON Server Local Deployment](https://help.ayon.app/en/help/articles/2293963-ayon-server-local-deployment)) for more information.
 
+>[!Note]
+> On initial start-up Ynput attempts to up up-sell its "Ynput Cloud" service. Let's skip that and proceed to configure a local server.
+
 # Windows Instructions
 
 On Windows, Docker Desktop with WSL is required. You may need to edit the _docker-compose.yml_ to comment out the line mapping _/etc/localtime_. See ([Windows-specific notes](https://help.ayon.app/en/help/articles/2293963-ayon-server-local-deployment#windows)).
