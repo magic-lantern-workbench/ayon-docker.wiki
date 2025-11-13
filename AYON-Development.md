@@ -6,19 +6,20 @@ cd ayon-docker
 docker compose up -d --build
 `````
 
-This sets up all the necessary containers to run AYON locally. After setup, you can access the server at http://localhost:5000/ ([AYON Server Local Deployment](https://help.ayon.app/en/help/articles/2293963-ayon-server-local-deployment)).
+This sets up all the necessary containers to run AYON locally. After setup, you can access the server at http://localhost:5000/.
+See ([AYON Server Local Deployment](https://help.ayon.app/en/help/articles/2293963-ayon-server-local-deployment)) for more information.
 
 # Windows Instructions
 
-On Windows, Docker Desktop with WSL is required. You may need to edit the _docker-compose.yml_ to comment out the line mapping /etc/localtime ([Windows-specific notes](https://help.ayon.app/en/help/articles/2293963-ayon-server-local-deployment#windows)).
+On Windows, Docker Desktop with WSL is required. You may need to edit the _docker-compose.yml_ to comment out the line mapping _/etc/localtime_. See ([Windows-specific notes](https://help.ayon.app/en/help/articles/2293963-ayon-server-local-deployment#windows)).
 
 # MacOS Instructions
 
-On Mac, if port 5000 is in use (common due to AirPlay Receiver), you can change the port in the d_ocker-compose.yml_ or disable AirPlay Receiver to avoid conflicts ([Mac port issue](https://help.ayon.app/en/help/articles/2293963-ayon-server-local-deployment#mac)).
+On Mac, if port 5000 is in use (common due to AirPlay Receiver), you can change the port in the _docker-compose.yml_ or disable AirPlay Receiver to avoid conflicts. See ([Mac port issue](https://help.ayon.app/en/help/articles/2293963-ayon-server-local-deployment#mac)).
 
 # Configuration
 
-For configuring AYON Docker, environment variables can be set either in a .env file or under the environment section of the _docker-compose.yml_. After changes, rebuild the containers with:
+For configuring AYON Docker, environment variables can be set either in a **.env** file or under the environment section of the _docker-compose.yml_. After changes, rebuild the containers with:
 
 `````
 docker compose up -d --build
@@ -28,7 +29,7 @@ See ([AYON Docker Configuration Options](https://help.ayon.app/en/help/articles/
 
 # Monitoring Resource Usage
 
-    To monitor resource usage of the AYON Docker containers, you can run:
+To monitor resource usage of the AYON Docker containers, you can run:
 
 `````
 docker stats
