@@ -21,6 +21,10 @@ See ([AYON Server Local Deployment](https://help.ayon.app/en/help/articles/22939
 > On initial start-up Ynput attempts to up-sell its "Ynput Cloud" service. Let's skip that and proceed to configure a local server.
 > Create an Administrative user and skip all the other prompts to automate the configuration.
 
+After creating an administrative user, you should be directed to the Home Bundles tab:
+
+<img width="1617" height="1001" alt="Ayon_Home-Bundles_20260107" src="https://github.com/user-attachments/assets/9df70bee-3f8d-462c-b782-1358de5cf427" />
+
 # Windows Instructions
 
 On Windows, Docker Desktop with WSL is required. You may need to edit the _docker-compose.yml_ to comment out the line mapping _/etc/localtime_. See ([Windows-specific notes](https://help.ayon.app/en/help/articles/2293963-ayon-server-local-deployment#windows)).
