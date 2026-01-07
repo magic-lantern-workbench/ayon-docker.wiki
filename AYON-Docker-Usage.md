@@ -1,3 +1,9 @@
+This page describes how build and use AYON using docker using Ubuntu 22.04 LTS.
+
+# Dependencies
+
+# Details
+
 To deploy a local AYON Server, you may clone the [ayon-docker repository](https://github.com/ynput/ayon-docker) and start the server via Docker Compose commands:
 
 `````
