@@ -1,4 +1,4 @@
-This page describes how build and use AYON using docker using Ubuntu 22.04 LTS.
+This page describes how build and use AYON using Docker on a Ubuntu 22.04.5 LTS Linux platform.
 
 # Dependencies
 
