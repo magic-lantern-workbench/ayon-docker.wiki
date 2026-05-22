@@ -1,6 +1,6 @@
-Welcome to the WizzerWorks ayon-docker wiki!
+Welcome to the Magic Lantern Workbench ayon-docker wiki!
 
-This documentation may be used to compliment information found in the original fork of ayon-docker.
+This documentation may be used to compliment information found in the original fork of ayon-docker. It provides information on how to use Ayon in context of the Magic Lantern Workbench tool suite.
 
 # Documentation
 
