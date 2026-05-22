@@ -17,13 +17,21 @@ A project in AYON is the dedicated workspace that contains everything related to
 
 Library projects are intended to store useful data, such as assets, that can be accessed and reused in other projects.
 
-## Folder
+# Folder
 
 The folder is the foundational component in AYON projects. Each Folder can have a type, which by default includes Episode, Sequence, Shot, and AssetBuild, but can be expanded to any type a project might require. Folders can be parented to each other, forming a hierarchy in the same way as directories on disk.
 
-## Tasks
+# Tasks
 
 A task defines a work area for an asset where an artist can work in. For example asset _characterA_ can have tasks named modeling and rigging. Tasks also have types. Multiple tasks of the same type may exist on an asset. A task with type fx could for example appear twice as fx_fire and fx_cloth.
 
 >[!Note]
 > Without a task you cannot launch a host application.
+
+# AYON Context
+
+The AYON Context is the fundamental locator that defines what you are currently working on within the AYON ecosystem. It is defined by three core components:
+
+1. the [Project](https://help.ayon.app/en/help/articles/3030530-ayon-glossary#q207c8mylmy) Name.
+2. the [Folder](https://help.ayon.app/en/help/articles/3030530-ayon-glossary#islxtspkbrk) Path (the asset or sequence location below your project).
+3. the [Task](https://help.ayon.app/en/help/articles/3030530-ayon-glossary#l5ts8rbppye) Name (e.g., modeling, animation, lighting).
