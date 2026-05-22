@@ -47,3 +47,7 @@ Usually, a product needs to be created in multiple 'flavors'. A character might 
 ### Version
 
 A numbered iteration of a given Product. Each Version has to contain at least one [representation](https://help.ayon.app/en/help/articles/3030530-ayon-glossary#p3k2dz5wty6).
+
+### Representation
+
+Each published Product version can be made up of multiple representations. These represent the actual data on disk as it's extracted from the DCC. 
