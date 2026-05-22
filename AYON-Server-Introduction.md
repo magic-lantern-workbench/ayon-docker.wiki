@@ -8,3 +8,22 @@ This page introduces the concepts of the AYON Server.
 # Overview
 
 AYON Server is the backend of your studio pipeline. It provides a database for all the metadata about the projects, users, versions, relationships, and all other pipeline-related information. It also provides a web-based user interface to allow for working with your published data or project structures, without having to install AYON desktop.
+
+# Project
+
+A project in AYON is the dedicated workspace that contains everything related to a specific production, including folders, tasks, work settings, configurations, published products, and scene files.
+
+## Library Project
+
+Library projects are intended to store useful data, such as assets, that can be accessed and reused in other projects.
+
+## Folder
+
+The folder is the foundational component in AYON projects. Each Folder can have a type, which by default includes Episode, Sequence, Shot, and AssetBuild, but can be expanded to any type a project might require. Folders can be parented to each other, forming a hierarchy in the same way as directories on disk.
+
+## Tasks
+
+A task defines a work area for an asset where an artist can work in. For example asset _characterA_ can have tasks named modeling and rigging. Tasks also have types. Multiple tasks of the same type may exist on an asset. A task with type fx could for example appear twice as fx_fire and fx_cloth.
+
+>[!Note]
+> Without a task you cannot launch a host application.
