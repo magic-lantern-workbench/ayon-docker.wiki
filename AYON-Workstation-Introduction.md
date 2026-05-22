@@ -8,3 +8,7 @@ This page introduces the concepts of the AYON Worksation.
 # Overview
 
 To use AYON in production, the Launcher app should be installed on each artist workstation, whether that is in the studio or at home in case of a distributed workflow. Once started, it lives in the system tray menu bar, and all of its tools are executed locally on the artist workstation.
+
+# AYON Launcher
+
+https://docs.ayon.dev/docs/dev_launcher/
