@@ -35,3 +35,11 @@ The AYON Context is the fundamental locator that defines what you are currently 
 1. the [Project](https://help.ayon.app/en/help/articles/3030530-ayon-glossary#q207c8mylmy) Name.
 2. the [Folder](https://help.ayon.app/en/help/articles/3030530-ayon-glossary#islxtspkbrk) Path (the asset or sequence location below your project).
 3. the [Task](https://help.ayon.app/en/help/articles/3030530-ayon-glossary#l5ts8rbppye) Name (e.g., modeling, animation, lighting).
+
+## Product
+
+Publishing any data from an AYON Folder (a shot, asset build, or any other type) results in a **Product**.
+
+### Variant
+
+Usually, a product needs to be created in multiple 'flavors'. A character might have multiple different looks, a model needs to be published in different resolutions, a standard animation rig might not be usable in a crowd system, and so on. Variants are here to accommodate all this variety that might be needed within a single asset.
