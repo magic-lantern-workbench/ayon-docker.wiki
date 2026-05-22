@@ -43,3 +43,7 @@ Publishing any data from an AYON Folder (a shot, asset build, or any other type)
 ### Variant
 
 Usually, a product needs to be created in multiple 'flavors'. A character might have multiple different looks, a model needs to be published in different resolutions, a standard animation rig might not be usable in a crowd system, and so on. Variants are here to accommodate all this variety that might be needed within a single asset.
+
+### Version
+
+A numbered iteration of a given Product. Each Version has to contain at least one [representation](https://help.ayon.app/en/help/articles/3030530-ayon-glossary#p3k2dz5wty6).
