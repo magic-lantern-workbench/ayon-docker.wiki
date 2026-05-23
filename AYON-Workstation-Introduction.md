@@ -13,6 +13,8 @@ To use AYON in production, the Launcher app should be installed on each artist w
 
 ## Launcher Installation
 
+Instructions for installing a launcher may be found at [Installing AYON Launcher on User Machine](https://help.ayon.app/en/help/articles/4678978-installing-ayon-launcher-on-user-machine).
+
 ## Launcher Build Instructions
 
 Documentation for building the launchers may be found at [AYON Launcher](https://docs.ayon.dev/docs/dev_launcher/).
