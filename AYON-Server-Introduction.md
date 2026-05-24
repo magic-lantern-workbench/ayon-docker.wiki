@@ -9,26 +9,7 @@ This page introduces the concepts of the AYON Server.
 
 AYON Server is the backend of your studio pipeline. It provides a database for all the metadata about the projects, users, versions, relationships, and all other pipeline-related information. It also provides a web-based user interface to allow for working with your published data or project structures, without having to install AYON desktop.
 
-# Project
-
-A project in AYON is the dedicated workspace that contains everything related to a specific production, including folders, tasks, work settings, configurations, published products, and scene files.
-
-## Library Project
-
-Library projects are intended to store useful data, such as assets, that can be accessed and reused in other projects.
-
-# Folder
-
-The folder is the foundational component in AYON projects. Each Folder can have a type, which by default includes Episode, Sequence, Shot, and AssetBuild, but can be expanded to any type a project might require. Folders can be parented to each other, forming a hierarchy in the same way as directories on disk.
-
-# Tasks
-
-A task defines a work area for an asset where an artist can work in. For example asset _characterA_ can have tasks named modeling and rigging. Tasks also have types. Multiple tasks of the same type may exist on an asset. A task with type fx could for example appear twice as fx_fire and fx_cloth.
-
->[!Note]
-> Without a task you cannot launch a host application.
-
-# AYON Context
+## AYON Context
 
 The AYON Context is the fundamental locator that defines what you are currently working on within the AYON ecosystem. It is defined by three core components:
 
@@ -36,11 +17,30 @@ The AYON Context is the fundamental locator that defines what you are currently 
 2. the [Folder](https://help.ayon.app/en/help/articles/3030530-ayon-glossary#islxtspkbrk) Path (the asset or sequence location below your project).
 3. the [Task](https://help.ayon.app/en/help/articles/3030530-ayon-glossary#l5ts8rbppye) Name (e.g., modeling, animation, lighting).
 
-## Product
+### Project
+
+A project in AYON is the dedicated workspace that contains everything related to a specific production, including folders, tasks, work settings, configurations, published products, and scene files.
+
+#### Library Project
+
+Library projects are intended to store useful data, such as assets, that can be accessed and reused in other projects.
+
+## Folder
+
+The folder is the foundational component in AYON projects. Each Folder can have a type, which by default includes Episode, Sequence, Shot, and AssetBuild, but can be expanded to any type a project might require. Folders can be parented to each other, forming a hierarchy in the same way as directories on disk.
+
+## Tasks
+
+A task defines a work area for an asset where an artist can work in. For example asset _characterA_ can have tasks named modeling and rigging. Tasks also have types. Multiple tasks of the same type may exist on an asset. A task with type fx could for example appear twice as fx_fire and fx_cloth.
+
+>[!Note]
+> Without a task you cannot launch a host application.
+
+# Product
 
 Publishing any data from an AYON Folder (a shot, asset build, or any other type) results in a **Product**.
 
-### Variant
+## Variant
 
 Usually, a product needs to be created in multiple 'flavors'. A character might have multiple different looks, a model needs to be published in different resolutions, a standard animation rig might not be usable in a crowd system, and so on. Variants are here to accommodate all this variety that might be needed within a single asset.
 
@@ -48,6 +48,6 @@ Usually, a product needs to be created in multiple 'flavors'. A character might 
 
 A numbered iteration of a given Product. Each Version has to contain at least one [representation](https://help.ayon.app/en/help/articles/3030530-ayon-glossary#p3k2dz5wty6).
 
-### Representation
+#### Representation
 
 Each published Product version can be made up of multiple representations. These represent the actual data on disk as it's extracted from the DCC. 
