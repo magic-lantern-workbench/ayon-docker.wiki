@@ -36,18 +36,22 @@ A task defines a work area for an asset where an artist can work in. For example
 >[!Note]
 > Without a task you cannot launch a host application.
 
-# Product
+## Product
 
 Publishing any data from an AYON Folder (a shot, asset build, or any other type) results in a **Product**.
 
-## Variant
+### Variant
 
 Usually, a product needs to be created in multiple 'flavors'. A character might have multiple different looks, a model needs to be published in different resolutions, a standard animation rig might not be usable in a crowd system, and so on. Variants are here to accommodate all this variety that might be needed within a single asset.
 
-### Version
+#### Version
 
 A numbered iteration of a given Product. Each Version has to contain at least one [representation](https://help.ayon.app/en/help/articles/3030530-ayon-glossary#p3k2dz5wty6).
 
-#### Representation
+##### Representation
 
-Each published Product version can be made up of multiple representations. These represent the actual data on disk as it's extracted from the DCC. 
+Each published Product version can be made up of multiple representations. These represent the actual data on disk as it's extracted from the DCC.
+
+# Server Configuration
+
+A video showing how to configure the AYON Server may be found [on YouTube](https://www.youtube.com/watch?v=kWXI955dmak)
