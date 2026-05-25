@@ -26,9 +26,17 @@ Change the "<server_name>" to the name of the AYON Server that will be utilized 
 
 Instructions for installing a launcher may be found at [Installing AYON Launcher on User Machine](https://help.ayon.app/en/help/articles/4678978-installing-ayon-launcher-on-user-machine).
 
-Essentially, login to the AYON server using a browser. Then download the launcher package by clicking "Download Launcher" from the
-pull-down menu in the upper, right-hand corner of the WebUI (i.e. user icon). A page will be displayed where you can pick the workstation
-version you are interested in installing. The package will be downloaded when you select the version.
+### Download Workstation Package
+
+To obtain the workstation package, login to the AYON server using a browser. Then download the launcher package by clicking "Download Launcher" from the pull-down menu in the upper, right-hand corner of the WebUI (i.e. user icon). A page will be displayed where you can pick the workstation version you are interested in installing. The package will be downloaded when you select the version on this page.
+
+### Ubuntu Installation
+
+Extract the package using "tar -xzvf <package>". For example
+
+`````
+tar -xzvf ~/Downloads/AYON-1.6.0-linux-ubuntu20.tar.gz
+`````
 
 ## Launcher Build Instructions
 
