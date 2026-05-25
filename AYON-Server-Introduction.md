@@ -58,10 +58,15 @@ Each published Product version can be made up of multiple representations. These
 
 To upload a launcher into the AYON Server, do the following:
 
-1. Go to the GitHub ayon-launcher releases page and download the launcher binaries (e.g., .exe for Windows, .tar.gz for Linux, .dmg for Mac). Releases may be found at https://github.com/ynput/ayon-launcher/releases.
+1. Go to the GitHub ayon-launcher releases page and download the launcher binaries (e.g., .exe for Windows, .tar.gz for Linux, .dmg for Mac). Releases may be found at https://github.com/ynput/ayon-launcher/releases. Download both the binary and the JSON manifest for each launcer.
 2. Open your **AYON Server** in your browser.
 3. Navigate to the **Bundles & Addons** tab.
 4. Click **Upload Launcher** and select your downloaded launcher file.
+
+For example, for the Ubuntu 20 v1.6.0 launcher, you will need to upload both the launcher and the manifest at the same time:
+
+* AYON-1.6.0-linux-ubuntu20.tar.gz
+* AYON-1.6.0-linux-ubuntu20.tar.gz.json
 
 # Resources
 
