@@ -40,7 +40,7 @@ tar -xzvf ~/Downloads/AYON-1.6.0-linux-ubuntu20.tar.gz
 
 This will extract the launcher into the _AYON-1.6.0-linux-ubuntu20_ directory.
 
-To run the application, execute the "_AYON-1.6.0-linux-ubuntu20/ayon_" application
+To run the application, execute the "_AYON-1.6.0-linux-ubuntu20/ayon_" application.
 
 ## Launcher Build Instructions
 
