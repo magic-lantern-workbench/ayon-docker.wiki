@@ -54,6 +54,8 @@ Each published Product version can be made up of multiple representations. These
 
 # Server Configuration
 
+This section provides information for configuring the AYON Server from scratch.
+
 ## Upload the Launcher
 
 To upload a launcher into the AYON Server, do the following:
@@ -67,6 +69,20 @@ For example, for the Ubuntu 20 v1.6.0 launcher, you will need to upload both the
 
 * AYON-1.6.0-linux-ubuntu20.tar.gz
 * AYON-1.6.0-linux-ubuntu20.tar.gz.json
+
+## Install Addons and Dependencies
+
+### ayon-core Installation
+
+The core addon logic (named ayon-core) is distributed as a .zip release package which contains the client code for your pipeline, DCC integrations, and publishing tools.
+
+* **Addon Releases**: Addon packages are released on the [GitHub ayon-core Releases](https://github.com/ynput/ayon-core/releases) page. These official ZIP files are designed to be directly uploaded to your AYON server.
+* **Third-Party Dependencies**: The core addon relies on image processing binaries like FFmpeg and OpenImageIO. These third-party tools are typically downloaded as a separate package creation step or part of a server addon.
+* **Dependency Packages**: Client-side Python modules are not bundled inside the ayon-core repository itself. Instead, these are bundled into separate Dependency Packages built via the ayon-dependencies-tool, which must also be uploaded to your AYON Server to create a functioning pipeline bundle.
+
+To install the ayon-core Addon, do the following:
+
+1 Go to the Gitlab ayon-core release page and download the __core-x.x.x.zip__ file. Releases may be found at _https://github.com/ynput/ayon-core/releases_. "x.x.x" in the filename is the version of the package (i.e. core-1.9.5.zip).
 
 # Resources
 
