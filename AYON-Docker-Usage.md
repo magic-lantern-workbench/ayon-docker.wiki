@@ -2,7 +2,7 @@ This page describes how build and use AYON using Docker on a Ubuntu 22.04.5 LTS 
 
 # Dependencies
 
-See [Docker Installation](https://github.com/WizzerWorks/ayon-docker/wiki/Docker-Installation) for Docker dependency instructions.
+See [Docker Installation](https://github.com/magic-lantern-workbench/ayon-docker/wiki/Docker-Installation) for Docker dependency instructions.
 
 # Details
 
