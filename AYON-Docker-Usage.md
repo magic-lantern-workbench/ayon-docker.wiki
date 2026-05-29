@@ -86,6 +86,36 @@ docker compose up -d --build
 >[!Note]
 > Don’t forget to backup first. See ([How to Update Your AYON Server](https://help.ayon.app/en/help/articles/3808641-how-to-update-your-ayon-server)).
 
+# Clobber Containers and Volumes
+
+To truly start AYON from scratch, you must remove both the active Docker containers and the underlying Docker volumes that store the database and addon caches.
+
+`````
+ docker compose down -v
+[+] down 5/5
+ ✔ Container ayon-docker-server-1   Removed                                                                                    1.1s 
+ ✔ Container ayon-docker-postgres-1 Removed                                                                                    0.2s 
+ ✔ Container ayon-docker-redis-1    Removed                                                                                    0.3s 
+ ✔ Volume ayon-docker_db            Removed                                                                                    0.0s 
+ ✔ Network ayon-docker_default      Removed
+`````
+
+The **-v** flag is critical here, as it forces the removal of named volumes.
+
+## Explicitly Remove Orphaned Data
+
+`````
+docker volume rm ayon-docker_postgres-data ayon-docker_ayon-addons
+`````
+
+## Prune Dangling Images and Caches
+
+`````
+docker system prune -a --volumes
+`````
+
+Note: Adjust the volume names if you customized them in your _docker-compose.yml_ file
+
 # Additional AYON Services
 
 You can also run additional AYON services in Docker, such as the AYON Service Host (ASH), which manages addon services through Docker containers and requires access to Docker socket (**/var/run/docker.sock**). See ([AYON Service Host (ASH)](https://help.ayon.app/en/help/articles/7620452-ayon-service-host-ash)).
