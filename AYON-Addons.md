@@ -13,13 +13,13 @@ The directory structure follows this format:
 
 **AYON Launcher (Clients)**: When users run the AYON Desktop app, it caches and stores the add-ons locally for offline capability and integrations.
 
-* Windows: %LOCALAPPDATA%\Ynput\AYON
-* Linux: ~/.local/share/AYON
-* macOS: ~/Library/Application Support/AYON
+* **Windows**: %LOCALAPPDATA%\Ynput\AYON
+* **Linux**: ~/.local/share/AYON
+* **macOS**: ~/Library/Application Support/AYON
 
 ### Managing add-ons via the web interface:
 
-Although physical files reside in the directory, add-on versions and configurations are bundled and activated via the Studio S"ettings -> Addons" pane.
+Although physical files reside in the directory, add-on versions and configurations are bundled and activated via the Studio "Settings -> Addons" pane.
 
 # ayon-core Addon
 
