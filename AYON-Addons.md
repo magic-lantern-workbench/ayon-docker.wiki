@@ -5,7 +5,7 @@ This page describes how install Addons to the AYON Server.
   * [Steps to Configure Addon Bundles](#steps-to-configure-addon-bundles)
 * [Addon File Location](#addon-file-location)
   * [Where physical files are located](#where-physical-files-are-located)
-  * [Managing addons via web interface)(#managing-addons-via-web-interface)
+  * [Managing addons via web interface](#managing-addons-via-web-interface)
 * [ayon-core Addon](#ayon-core-addon)
 
 # AYON Bundle Integration
