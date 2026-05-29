@@ -56,11 +56,11 @@ See ([AYON Docker Configuration Options](https://help.ayon.app/en/help/articles/
 
 ## Install Addons
 
-In order to do anything with AYON, you will need to install addons. The **core** addon is required.
+In order to do anything with AYON, you will need to install addons. The **ayon-core** addon is required.
 
 See the following pages for detailed information on each addon:
 
-* [core](https://github.com/magic-lantern-workbench/ayon-docker/wiki/AYON-Addons#core-addon) Addon
+* [ayon-core](https://github.com/magic-lantern-workbench/ayon-docker/wiki/AYON-Addons#ayon-core-addon) Addon
 
 # Monitoring Resource Usage
 
