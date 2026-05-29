@@ -1,8 +1,9 @@
 This page describes how install Addons to the AYON Server.
 
 ## Table of Contents
-* [AYON bundle Integration](#ayon-bundle-integration)
+* [AYON Bundle Integration](#ayon-bundle-integration)
   * [Steps to Configure Addon Bundles](#steps-to-configure-addon-bundles)
+  * [Activating the Bundle](#activating-the-bundle)
 * [Addon File Location](#addon-file-location)
   * [Where physical files are located](#where-physical-files-are-located)
   * [Managing Addons via Web Interface](#managing-addons-via-web-interface)
@@ -19,6 +20,13 @@ To configure addon bundles in AYON, you use the Server web interface to group sp
 3. **Select Add-on Versions**: You will see a list of all installed add-ons. For each add-on, click the dropdown menu and select the exact version you want to include in this bundle.
 4. **Set the Launcher Version**: Choose the specific AYON Launcher desktop version that matches this bundle configuration.
 5. **Save the Bundle**: Click the Save button to store your configuration.
+
+## Activating the Bundle
+
+Creating a bundle does not automatically deploy it to your users. You must promote it to an active status:
+
+* **Production**: Mark the bundle as _Production_ to roll it out to the entire studio.
+* **Staging**: Mark the bundle as _Staging_ to test it with a select group of users or projects before a full rollout.
 
 # Addon File Location
 
