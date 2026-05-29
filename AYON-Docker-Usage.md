@@ -40,7 +40,7 @@ For configuring AYON Docker, environment variables can be set either in a **.env
 `````
 docker compose up -d --build
 `````
-You should the following docker containers start up:
+You should see the following docker containers start up:
 
 `````
 docker compose up -d --build
@@ -56,13 +56,11 @@ See ([AYON Docker Configuration Options](https://help.ayon.app/en/help/articles/
 
 ## Install Addons
 
-In order to do anything with Ayon, you will need to install addons. The **core** addon is required.
+In order to do anything with AYON, you will need to install addons. The **core** addon is required.
 
 See the following pages for detailed information on each addon:
 
-* [core]
-
-
+* [core](https://github.com/magic-lantern-workbench/ayon-docker/wiki/AYON-Addons#core-addon) Addon
 
 # Monitoring Resource Usage
 
