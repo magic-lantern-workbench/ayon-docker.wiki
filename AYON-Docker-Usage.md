@@ -40,8 +40,29 @@ For configuring AYON Docker, environment variables can be set either in a **.env
 `````
 docker compose up -d --build
 `````
+You should the following docker containers start up:
+
+`````
+docker compose up -d --build
+WARN[0000] No services to build                         
+[+] up 4/4
+ ✔ Network ayon-docker_default      Created                                                                                    0.0s 
+ ✔ Container ayon-docker-redis-1    Created                                                                                    0.1s 
+ ✔ Container ayon-docker-postgres-1 Healthy                                                                                    5.9s 
+ ✔ Container ayon-docker-server-1   Created  
+`````
 
 See ([AYON Docker Configuration Options](https://help.ayon.app/en/help/articles/4287499-ayon-docker-configuration-options)) for more details.
+
+## Install Addons
+
+In order to do anything with Ayon, you will need to install addons. The **core** addon is required.
+
+See the following pages for detailed information on each addon:
+
+* [core]
+
+
 
 # Monitoring Resource Usage
 
