@@ -5,7 +5,7 @@ This page describes how install Addons to the AYON Server.
   * [Steps to Configure Addon Bundles](#steps-to-configure-addon-bundles)
 * [Addon File Location](#addon-file-location)
   * [Where physical files are located](#where-physical-files-are-located)
-  * [Managing addons via web interface](#managing-addons-via-web-interface)
+  * [Managing Addons via Web Interface](#managing-addons-via-web-interface)
 * [ayon-core Addon](#ayon-core-addon)
 
 # AYON Bundle Integration
@@ -37,7 +37,7 @@ The directory structure follows this format:
 * **Linux**: ~/.local/share/AYON
 * **macOS**: ~/Library/Application Support/AYON
 
-## Managing addons via web interface
+## Managing Addons via Web Interface
 
 Although physical files reside in the directory, add-on versions and configurations are bundled and activated via the Studio "Settings -> Addons" pane.
 
