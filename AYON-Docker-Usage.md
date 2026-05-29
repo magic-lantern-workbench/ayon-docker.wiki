@@ -14,7 +14,25 @@ cd ayon-docker
 docker compose up -d --build
 `````
 
-This sets up all the necessary containers to run AYON locally. After setup, you can access the server at http://localhost:5000/.
+This sets up all the necessary containers to run AYON locally. It also creates a Volume, _ayon-docker-db_, used for Server configuration and customization. If successful, you should see
+
+`````
+$ docker compose up -d --build
+[+] up 61/62
+[+] up 67/67is:alpine      Pulled                                                                                              7.1s 
+ ✔ Image redis:alpine               Pulled                                                                                     7.1s 
+ ✔ Image ynput/ayon:latest          Pulled                                                                                    11.7s 
+ ✔ Image postgres:15                Pulled                                                                                     8.9s 
+ ✔ Network ayon-docker_default      Created                                                                                    0.0s 
+ ✔ Volume ayon-docker_db            Created                                                                                    0.0s 
+ ✔ Container ayon-docker-redis-1    Created                                                                                    0.5s 
+ ✔ Container ayon-docker-postgres-1 Healthy                                                                                    6.3s 
+ ✔ Container ayon-docker-server-1   Created 
+`````
+
+## Web User Interface
+
+After setup, you can access the server at http://localhost:5000/.
 See ([AYON Server Local Deployment](https://help.ayon.app/en/help/articles/2293963-ayon-server-local-deployment)) for more information.
 
 >[!Note]
