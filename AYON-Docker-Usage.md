@@ -9,7 +9,7 @@ See [Docker Installation](https://github.com/magic-lantern-workbench/ayon-docker
 To deploy a local AYON Server, you may clone the [ayon-docker repository](https://github.com/ynput/ayon-docker) and start the server via Docker Compose commands:
 
 `````
-git clone https://github.com/WizzerWorks/ayon-docker.git
+git clone https://github.com/magic-lantern-workbench/ayon-docker.git
 cd ayon-docker
 docker compose up -d --build
 `````
