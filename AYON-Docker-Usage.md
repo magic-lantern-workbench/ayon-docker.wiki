@@ -25,11 +25,11 @@ After creating an administrative user, you should be directed to the Home Bundle
 
 <img width="1617" height="1001" alt="Ayon_Home-Bundles_20260107" src="https://github.com/user-attachments/assets/9df70bee-3f8d-462c-b782-1358de5cf427" />
 
-# Windows Instructions
+## Windows Instructions
 
 On Windows, Docker Desktop with WSL is required. You may need to edit the _docker-compose.yml_ to comment out the line mapping _/etc/localtime_. See ([Windows-specific notes](https://help.ayon.app/en/help/articles/2293963-ayon-server-local-deployment#windows)).
 
-# MacOS Instructions
+## MacOS Instructions
 
 On Mac, if port 5000 is in use (common due to AirPlay Receiver), you can change the port in the _docker-compose.yml_ or disable AirPlay Receiver to avoid conflicts. See ([Mac port issue](https://help.ayon.app/en/help/articles/2293963-ayon-server-local-deployment#mac)).
 
