@@ -1,5 +1,20 @@
 This page describes how install Addons to the Ayon Server.
 
-# Core Addon
+# ayon-core Addon
 
-The **core** addon is required in order to do anything with the AYON ecosystem (i.e workspace and server).
+The **ayon-core** addon is required in order to do anything with the AYON ecosystem (i.e workspace and server).
+
+The core addon logic (named ayon-core) is distributed as a .zip release package which contains the client code for your pipeline, DCC integrations, and publishing tools.
+
+* **Addon Releases**: Addon packages are released on the [GitHub ayon-core Releases](https://github.com/ynput/ayon-core/releases) page. These official ZIP files are designed to be directly uploaded to your AYON server.
+* **Third-Party Dependencies**: The core addon relies on image processing binaries like FFmpeg and OpenImageIO. These third-party tools are typically downloaded as a separate package creation step or part of a server addon.
+* **Dependency Packages**: Client-side Python modules are not bundled inside the ayon-core repository itself. Instead, these are bundled into separate Dependency Packages built via the ayon-dependencies-tool, which must also be uploaded to your AYON Server to create a functioning pipeline bundle.
+
+* **The AYON Launcher**: End-users do not download the core package directly. Instead, they use the _AYON Launcher_, a standalone desktop application. Once connected to your server, the launcher will automatically download and apply the correct ayon_core versions and dependency packages defined by your production bundle
+
+To install the ayon-core Addon, do the following:
+
+1. Go to the Gitlab ayon-core release page and download the __core-x.x.x.zip__ file. Releases may be found at _https://github.com/ynput/ayon-core/releases_. "x.x.x" in the filename is the version of the package (i.e. core-1.9.5.zip).
+2. Open your **AYON Server** in your browser.
+3. Navigate to the **Addons** tab in the **Studio Settings**.
+4. Click **Upload Addons** and select your downloaded core-x.x.x.zip file.
