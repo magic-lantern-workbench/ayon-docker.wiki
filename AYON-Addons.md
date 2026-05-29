@@ -1,4 +1,22 @@
-This page describes how install Addons to the Ayon Server.
+This page describes how install Addons to the AYON Server.
+
+When you install add-ons on a self-hosted AYON server using Docker, they are physically saved in the _addons_ directory of your server deployment.
+
+The directory structure follows this format:
+_addons/{addon_name}/{addon_version}/_
+
+Where the physical files are located:
+
+**Docker Setup**: By default, files are mapped to the {ayon-docker-repo}/addons/ directory on your host machine. You can manage these files manually by uploading zipped add-ons or by using development folders.
+
+**AYON Launcher (Clients)**: When users run the AYON Desktop app, it caches and stores the add-ons locally for offline capability and integrations.
+
+* Windows: %LOCALAPPDATA%\Ynput\AYON
+* Linux: ~/.local/share/AYON
+* macOS: ~/Library/Application Support/AYON
+
+Managing add-ons via the web interface:
+Although physical files reside in the directory, add-on versions and configurations are bundled and activated via the Studio S"ettings -> Addons" pane.
 
 # ayon-core Addon
 
