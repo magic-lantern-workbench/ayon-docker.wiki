@@ -2,7 +2,7 @@ This page describes how install Addons to the AYON Server.
 
 ## Table of Contents
 * [Addon File Location](#addon-file-location)
-* [ayon-core Addon](#ayon-file-location)
+* [ayon-core Addon](#ayon-core-location)
 
 # Addon File Location
 
