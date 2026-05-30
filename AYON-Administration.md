@@ -37,3 +37,63 @@ In Powershell on Windows it is "docker compose exec postgres pg_dump -U ayon | O
 And the other way around like "docker compose exec -T postgres psql -U ayon ayon < backup.sql".
 
 In Powershell on Windows it is "powershell cat backup.sql | docker compose exec -T postgres psql -U ayon ayon".
+
+# Clobber Containers and Volumes
+
+To truly start AYON from scratch, you must remove both the active Docker containers and the underlying Docker volumes that store the database and addon caches.
+
+`````
+ docker compose down -v
+[+] down 5/5
+ ✔ Container ayon-docker-server-1   Removed                                                                                    1.1s 
+ ✔ Container ayon-docker-postgres-1 Removed                                                                                    0.2s 
+ ✔ Container ayon-docker-redis-1    Removed                                                                                    0.3s 
+ ✔ Volume ayon-docker_db            Removed                                                                                    0.0s 
+ ✔ Network ayon-docker_default      Removed
+`````
+
+The **-v** flag is critical here, as it forces the removal of named volumes.
+
+## Explicitly Remove Orphaned Data
+
+`````
+docker volume rm ayon-docker_postgres-data ayon-docker_ayon-addons
+`````
+
+Note: Adjust the volume names if you customized them in your _docker-compose.yml_ file
+
+## Prune Dangling Images and Caches
+
+>[!Warning]
+> This will remove:
+>  - all stopped containers
+>  - all networks not used by at least one container
+>  - all anonymous volumes not used by at least one container
+>  - all images without at least one container associated to them
+>  - all build cache
+
+`````
+docker system prune -a --volumes
+`````
+
+## Troubleshooting
+
+### Unable to Login as admin
+
+If you can't login as admin/admin from the Web UI after re-building the containers from scratch, try running setup from the ayon-docker project directory.
+
+`````
+$ make setup
+docker compose exec -T server python -m setup - < settings/template.json
+INFO    __main__                   | Starting setup
+DEBUG   setup.database             | Applying 12 database migrations
+INFO    setup.template             | Force install requested
+INFO    setup.template             | Reading setup file from stdin
+DEBUG   setup.users                | Creating password for user admin
+INFO    setup.users                | Saving user admin
+DEBUG   setup.users                | Creating api key for user service
+INFO    setup.users                | Saving user service
+SUCCESS __main__                   | Setup is finished
+
+Reloading the server...
+`````
