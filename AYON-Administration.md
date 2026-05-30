@@ -2,7 +2,7 @@ This page provides information on how to administer the AYON Servers.
 
 # AYON Docker Administration
 
-## Cleanu, Pruning and Clearing Docker Caches
+## Cleanup, Pruning and Clearing Docker Caches
 
 Generally its along the lines of "docker buildx prune". Where _buildx_ is the container, image, etc. Just be sure not to blow your volumes away unless you are truly starting over!
 
@@ -36,4 +36,4 @@ In Powershell on Windows it is "docker compose exec postgres pg_dump -U ayon | O
 
 And the other way around like "docker compose exec -T postgres psql -U ayon ayon < backup.sql".
 
-In Powershell on Windows is "powershell cat backup.sql | docker compose exec -T postgres psql -U ayon ayon".
+In Powershell on Windows it is "powershell cat backup.sql | docker compose exec -T postgres psql -U ayon ayon".
