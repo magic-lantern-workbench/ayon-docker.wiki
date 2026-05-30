@@ -78,13 +78,15 @@ In order to do anything with AYON, you will need to install addons. The **ayon-c
 
 See the following pages for detailed information on each addon:
 
-* [ayon-core](https://github.com/magic-lantern-workbench/ayon-docker/wiki/AYON-Addons#ayon-core-addon) Addon
+* [ayon-core Addon](https://github.com/magic-lantern-workbench/ayon-docker/wiki/AYON-Addons#ayon-core-addon)
 
 ## Install Dependencies
 
 Addons have dependencies that also need to be installed on the AYON server.
 
- * TBD
+See the following pages for detailed information on each addon dependencies:
+
+ * [ayon-core Dependencies](https://github.com/magic-lantern-workbench/ayon-docker/wiki/AYON-Dependencies#ayon-core-dependencies)
 
 # Monitoring Resource Usage
 
