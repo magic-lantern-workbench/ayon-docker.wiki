@@ -80,6 +80,12 @@ See the following pages for detailed information on each addon:
 
 * [ayon-core](https://github.com/magic-lantern-workbench/ayon-docker/wiki/AYON-Addons#ayon-core-addon) Addon
 
+## Install Dependencies
+
+Addons have dependencies that also need to be installed on the AYON server.
+
+ * TBD
+
 # Monitoring Resource Usage
 
 To monitor resource usage of the AYON Docker containers, you can run:
