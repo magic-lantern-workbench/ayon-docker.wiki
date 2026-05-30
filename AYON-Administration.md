@@ -60,7 +60,8 @@ The **-v** flag is critical here, as it forces the removal of named volumes.
 docker volume rm ayon-docker_postgres-data ayon-docker_ayon-addons
 `````
 
-Note: Adjust the volume names if you customized them in your _docker-compose.yml_ file
+>[!Note]
+> Adjust the volume names if you customized them in your _docker-compose.yml_ file
 
 ## Prune Dangling Images and Caches
 
