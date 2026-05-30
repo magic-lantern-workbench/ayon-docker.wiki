@@ -142,6 +142,28 @@ Note: Adjust the volume names if you customized them in your _docker-compose.yml
 docker system prune -a --volumes
 `````
 
+## Troubleshooting
+
+### Unable to Login as admin
+
+If you can't login as admin/admin from the Web UI after re-building the containers from scratch, try running setup from the ayon-docker project directory.
+
+`````
+$ make setup
+docker compose exec -T server python -m setup - < settings/template.json
+INFO    __main__                   | Starting setup
+DEBUG   setup.database             | Applying 12 database migrations
+INFO    setup.template             | Force install requested
+INFO    setup.template             | Reading setup file from stdin
+DEBUG   setup.users                | Creating password for user admin
+INFO    setup.users                | Saving user admin
+DEBUG   setup.users                | Creating api key for user service
+INFO    setup.users                | Saving user service
+SUCCESS __main__                   | Setup is finished
+
+Reloading the server...
+`````
+
 # Additional AYON Services
 
 You can also run additional AYON services in Docker, such as the AYON Service Host (ASH), which manages addon services through Docker containers and requires access to Docker socket (**/var/run/docker.sock**). See ([AYON Service Host (ASH)](https://help.ayon.app/en/help/articles/7620452-ayon-service-host-ash)).
