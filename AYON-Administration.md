@@ -8,7 +8,7 @@ Generally its along the lines of "docker buildx prune". Where _buildx_ is the co
 
 Run "docker system prune -a" on development machine as part of digital hygiene procedure. It tells you what it is going to delete (unused things). Make sure to keep stuff you want to keep running.
 
-## Dump entire database
+## Dump Entire Database
 
 `````
 docker compose exec postgres pg_dump -U ayon > backup.sql
@@ -24,11 +24,11 @@ Source: https://discord.com/channels/517362899170230292/611571347058982927/11874
 4. run "docker compose exec -T postgres psql -U ayon ayon < backup.sql" to restore the backup
 5. start everything using "docker compose up"
 
-By the way, this method also allows upgrading the database server. If you dump the db storage and restore it on the target machine, you need to use the same postgres version, while using pg_dump converts everything in the database to a huge list of sql queries, which you can run on a newer postgres database.
+This method also allows upgrading the database server. If you dump the db storage and restore it on the target machine, you need to use the same **postgres** version, while using pg_dump converts everything in the database to a huge list of sql queries, which you can run on a newer postgres database.
 
-### Windows
+### Windows Troubleshooting
 
-Note: The exact commands may differ on Windows see [here](https://discord.com/channels/517362899170230292/563751989075378201/1262795946081648700) for a Powershell example:
+Note: The exact commands may differ on Windows see [here](https://discord.com/channels/517362899170230292/563751989075378201/1262795946081648700) for a **Powershell** example:
 
 If you are struggling with re-directions like "docker compose exec postgres pg_dump -U ayon > backup.sql".
 
