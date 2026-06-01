@@ -47,7 +47,7 @@ The directory structure follows this format:
 
 ## Managing Addons via Web Interface
 
-Although physical files reside in the directory, add-on versions and configurations are bundled and activated via the Studio "Settings -> Addons" pane.
+Although physical files reside in the directory, addon versions and configurations are bundled and activated via the Studio "**Settings -> Addons**" pane.
 
 # ayon-core Addon
 
@@ -56,8 +56,12 @@ The **ayon-core** addon is required in order to do anything with the AYON ecosys
 The core addon logic (named ayon-core) is distributed as a .zip release package which contains the client code for your pipeline, DCC integrations, and publishing tools.
 
 * **Addon Releases**: Addon packages are released on the [GitHub ayon-core Releases](https://github.com/ynput/ayon-core/releases) page. These official ZIP files are designed to be directly uploaded to your AYON server.
+
 * **Third-Party Dependencies**: The core addon relies on image processing binaries like FFmpeg and OpenImageIO. These third-party tools are typically downloaded as a separate package creation step or part of a server addon.
+
 * **Dependency Packages**: Client-side Python modules are not bundled inside the ayon-core repository itself. Instead, these are bundled into separate Dependency Packages built via the ayon-dependencies-tool, which must also be uploaded to your AYON Server to create a functioning pipeline bundle.
+
+See [WizzerWorks ayon-core Dependencies](https://github.com/magic-lantern-workbench/ayon-dependencies-tool/wiki) for more information.
 
 * **The AYON Launcher**: End-users do not download the core package directly. Instead, they use the _AYON Launcher_, a standalone desktop application. Once connected to your server, the launcher will automatically download and apply the correct ayon_core versions and dependency packages defined by your production bundle
 
