@@ -59,7 +59,7 @@ The core addon logic (named ayon-core) is distributed as a .zip release package 
 
 * **Third-Party Dependencies**: The core addon relies on image processing binaries like FFmpeg and OpenImageIO. These third-party tools are typically downloaded as a separate package creation step or part of a server addon.
 
-* **Dependency Packages**: Client-side Python modules are not bundled inside the ayon-core repository itself. Instead, these are bundled into separate Dependency Packages built via the ayon-dependencies-tool, which must also be uploaded to your AYON Server to create a functioning pipeline bundle. See [WizzerWorks ayon-core Dependencies](https://github.com/magic-lantern-workbench/ayon-dependencies-tool/wiki) for more information.
+* **Dependency Packages**: Client-side Python modules are not bundled inside the ayon-core repository itself. Instead, these are bundled into separate Dependency Packages built via the ayon-dependencies-tool, which must also be uploaded to your AYON Server to create a functioning pipeline bundle. See [WizzerWorks ayon-core Dependencies](https://github.com/magic-lantern-workbench/ayon-dependencies-tool/wiki/ayon%E2%80%90core-Dependencies) for more information.
 
 * **The AYON Launcher**: End-users do not download the core package directly. Instead, they use the _AYON Launcher_, a standalone desktop application. Once connected to your server, the launcher will automatically download and apply the correct ayon_core versions and dependency packages defined by your production bundle
 
