@@ -11,9 +11,13 @@ A generic dependency package is shipped with the AYON pipeline releases. To obta
 
 # Build and Upload a Custom Dependency Package
 
-You can build a dependency package yourself for a particular bundle using the [ayon-dependencies-tool](https://github.com/ynput/ayon-dependencies-tool). For a step-by-step guide, see: [What are dependency packages and how to update them?](https://community.ynput.io/t/what-are-dependency-package-and-how-to-update-them/1991).
+You can build a dependency package yourself for a particular bundle using the [ayon-dependencies-tool](https://github.com/ynput/ayon-dependencies-tool). Concise information on how to build a custom dependency package can be found on the [Magic Lantern Workbench ayon-dependencies-tool](https://github.com/magic-lantern-workbench/ayon-dependencies-tool/wiki) wiki.
+
+For a step-by-step guide, see: [What are dependency packages and how to update them?](https://community.ynput.io/t/what-are-dependency-package-and-how-to-update-them/1991).
 
 ## Addon Dependencies
+
+The ayon-dependencies-tool will automatically figure out the bundle addons dependencies. It will build a .zip package and install them into the server based on variables set in .env.
 
 ### ayon-core Dependencies
 
