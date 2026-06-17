@@ -17,7 +17,7 @@ For a step-by-step guide, see: [What are dependency packages and how to update t
 
 ## Addon Dependencies
 
-The _ayon-dependencies-tool_ will automatically figure out the bundle addon's dependencies. It will build a **.zip** package and install them into the server based on variables set in .env.
+The _ayon-dependencies-tool_ will automatically figure out the bundle addon's dependencies. It will build a **.zip** package and install them into the server based on variables set in **.env**.
 
 ### ayon-core Dependencies
 
