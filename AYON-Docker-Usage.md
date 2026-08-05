@@ -112,6 +112,15 @@ docker compose up -d --build
 >[!Note]
 > Don’t forget to backup first. See ([How to Update Your AYON Server](https://help.ayon.app/en/help/articles/3808641-how-to-update-your-ayon-server)).
 
+# Stop Docker Services
+
+To stop the Docker containers, do
+
+`````
+cd ayon-docker
+docker compose down
+`````
+
 # Additional AYON Services
 
 You can also run additional AYON services in Docker, such as the AYON Service Host (ASH), which manages addon services through Docker containers and requires access to Docker socket (**/var/run/docker.sock**). See ([AYON Service Host (ASH)](https://help.ayon.app/en/help/articles/7620452-ayon-service-host-ash)).
